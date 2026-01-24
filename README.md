@@ -2,7 +2,7 @@
 
 **Automation Engineer | Problem Solver | Student Tool Builder**
 
-I'm a developer who believes in working smarter, not harder. I build automation tools that do my chores for me, and I create practical SaaS products that solve real student problems. My philosophy: if[...]  
+I'm a developer who believes in working smarter, not harder. I build automation tools that do my chores for me, and I create practical SaaS products that solve real student problems.
 
 ## About Me
 
