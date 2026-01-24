@@ -40,77 +40,86 @@ I'm a developer who believes in working smarter, not harder. I build automation 
 
 ---
 
-## Flagship Product
+## Featured Projects
 
-### [CourseCraft](https://coursecraft.xyz) - Class Scheduler App *(My Inverted Spear of Heaven)*
+<div align="center">
+
+### Flagship Product
+
+<a href="https://coursecraft.xyz" target="_blank">
+  <img src="https://img.shields.io/badge/Live_at-coursecraft.xyz-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logoColor=white" />
+</a>
+
+</div>
+
+<table>
+<tr>
+<td width="100%">
+
+### [CourseCraft](https://coursecraft.xyz) - *My Inverted Spear of Heaven*
+
+<div>
+  <img src="https://img.shields.io/badge/Users-200+-success?style=flat-square&logo=users" />
+  <img src="https://img.shields.io/badge/Paid_Subscribers-20+-blue?style=flat-square&logo=stripe" />
+  <img src="https://img.shields.io/badge/Status-Production-brightgreen?style=flat-square&logo=checkmarx" />
+  <img src="https://img.shields.io/badge/Revenue-Generating-gold?style=flat-square&logo=cashapp" />
+</div>
+
+<br>
 
 **A production SaaS that generates conflict-free course schedules for university students**
 
-**Real Impact:**
-- **200+ active users** each trimester
+#### Real Impact:
+- **200+ active users** each trimester  
 - **20+ paid subscribers** generating real revenue
 - Running in production since June 2025
 - Students' go-to tool for section selection at UIU
 
-**Technical Achievements:**
+#### Technical Achievements:
 - **CSP Solver**: Implemented Constraint Satisfaction Problem algorithm in JavaScript
-- **Hard & Soft Constraints**: Support for mandatory rules (no time conflicts) and preferences (early classes, specific faculty)
+- **Hard & Soft Constraints**: Support for mandatory rules (no time conflicts) and preferences
 - **Real-time Validation**: Client-side constraint checking for instant feedback
 - **Banana Economy**: Custom virtual currency system for freemium/premium tiers
 - **CUSTOM BKASH PAYMENT SYSTEM**: 
   - Tried to reach bKash for official API - **Got ghosted**
   - Did what any engineer would do - **Built my own solution**
   - Now accepting real payments from users **without their official API**
-  - Fully functional payment collection, verification, and reconciliation system
   - Processing 20+ payments per trimester with zero API access
-  - **This is peak "if they won't help you, help yourself" engineering**
-- **Smart Caching**: IndexedDB-based versioned cache system for optimal performance
+  - **Peak "if they won't help you, help yourself" engineering**
+- **Smart Caching**: IndexedDB-based versioned cache system
 - **Scalable Backend**: Python Flask on Google Cloud Run + Supabase PostgreSQL
 
-**Tech Stack:**
-- Frontend: React 19, Material-UI, Vite
-- Backend: Python Flask (Google Cloud Run)
-- Database: Supabase (PostgreSQL)
-- Caching: IndexedDB via idb-keyval
-- Auth: Supabase Authentication
-- Payments: **Custom-built bKash integration (no official API needed!)**
-- Deployment: Vercel (Frontend) + Google Cloud (Backend)
+#### Tech Stack:Frontend: React 19 • Material-UI • Vite Backend: SupabaseRPC Database: Supabase (PostgreSQL) Auth: Supabase Authentication Payments: Custom bKash Integration Deploy: Netlify
 
-**Why It's Special:**
-- Solves a real pain point for students during course registration
-- Generates schedules in seconds that would take hours to manually figure out
-- Freemium model with premium features (my first profitable side project!)
-- **Built a complete payment system from scratch when the official provider wouldn't respond**
-- Proof that you don't need permission or official APIs to build what you need
+#### Why It's Special:
+> Solves a real pain point for students during course registration. Generates schedules in seconds that would take hours to manually figure out. **Built a complete payment system from scratch when the official provider wouldn't respond.** Proof that you don't need permission or official APIs to build what you need.
 
----
+<div align="center">
+  <a href="https://coursecraft.xyz" target="_blank">
+    <img src="https://img.shields.io/badge/Try_it_Now-coursecraft.xyz-FF6B6B?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  </a>
+</div>
 
-## The bKash Story - When APIs Don't Respond, Engineers Innovate
-
-**The Problem:**
-- Needed to accept payments for CourseCraft premium subscriptions
-- bKash is the dominant payment method in Bangladesh
-- Applied for their official API access
-- Sent emails, filled forms, waited...
-- **Got absolutely ZERO response from them**
-
-**The Solution:**
-- **Built my own bKash payment collection system**
-- Reverse-engineered the payment flow without API access
-- Created secure payment verification mechanism
-- Built payment tracking and reconciliation dashboard
-- Now processing 20+ payments per trimester successfully
-
-**The Lesson:**
-> **"Don't wait for permission. If you need something to work and they won't help you, build it yourself."**
-
-This is what separates engineers from everyone else. We don't wait for APIs to be handed to us. We solve problems.
+</td>
+</tr>
+</table>
 
 ---
 
-## Automation Projects - Because I'm Lazy (Efficiently!)
+## Automation Arsenal - Because I'm Lazy (Efficiently!)
+
+<table>
+<tr>
+<td width="50%">
 
 ### [UCAM Results Notifier Bot](https://github.com/arnobiscoding/UCAM-Results-Notifier)
+
+<div>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" />
+  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" />
+</div>
+
 **Never manually check for exam results again!**
 
 Automated bot that monitors the UCAM portal and sends personalized Telegram notifications when results are published.
@@ -123,11 +132,23 @@ Automated bot that monitors the UCAM portal and sends personalized Telegram noti
 - Designed for Windows Task Scheduler automation
 - Comprehensive logging system
 
-**Tech:** Python, Selenium, Telegram Bot API, BeautifulSoup
+<div align="center">
+  <a href="https://github.com/arnobiscoding/UCAM-Results-Notifier">
+    <img src="https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</div>
 
----
+</td>
+<td width="50%">
 
-### [UIU Course Evaluation Automation Bot](https://github.com/arnobiscoding/UIU-Course-Evaluation-Automation-Bot)
+### [UIU Course Evaluation Bot](https://github.com/arnobiscoding/UIU-Course-Evaluation-Automation-Bot)
+
+<div>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" />
+  <img src="https://img.shields.io/badge/ASP.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+</div>
+
 **Automate the most tedious task of every trimester!**
 
 Automatically fills out all UIU course evaluations in minutes instead of hours.
@@ -140,11 +161,26 @@ Automatically fills out all UIU course evaluations in minutes instead of hours.
 - Headless and visible modes for debugging
 - Built-in retry mechanisms for flaky elements
 
-**Tech:** Python, Selenium, ASP.NET handling
+<div align="center">
+  <a href="https://github.com/arnobiscoding/UIU-Course-Evaluation-Automation-Bot">
+    <img src="https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</div>
 
----
+</td>
+</tr>
+
+<tr>
+<td width="50%">
 
 ### [UIU eLMS Email Scraper](https://github.com/arnobiscoding/UIU-eLMS-email-scraper)
+
+<div>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" />
+  <img src="https://img.shields.io/badge/Speed-5x_Faster-success?style=flat-square&logo=lightning" />
+</div>
+
 **Extract student and faculty data in bulk from UIU's LMS**
 
 **Features:**
@@ -157,11 +193,23 @@ Automatically fills out all UIU course evaluations in minutes instead of hours.
 
 **Performance:** ~30 seconds to process 50 participants!
 
-**Tech:** Python, Selenium, JSON
+<div align="center">
+  <a href="https://github.com/arnobiscoding/UIU-eLMS-email-scraper">
+    <img src="https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</div>
 
----
+</td>
+<td width="50%">
 
 ### [Exam Routine Extractor](https://github.com/arnobiscoding/Exam-Routine-Extractor)
+
+<div>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/BeautifulSoup-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white" />
+</div>
+
 **Parse complex Google Sheets exam routines into machine-readable JSON**
 
 Extracts exam schedules for EEE, CSE, BBA/BSECO, and BA English from messy HTML exports.
@@ -172,11 +220,26 @@ Extracts exam schedules for EEE, CSE, BBA/BSECO, and BA English from messy HTML 
 - Handles edge cases and table structure changes
 - Supports multiple departments (easily extensible)
 
-**Tech:** Python, BeautifulSoup, Requests, LXML
+<div align="center">
+  <a href="https://github.com/arnobiscoding/Exam-Routine-Extractor">
+    <img src="https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</div>
 
----
+</td>
+</tr>
+
+<tr>
+<td width="50%">
 
 ### [BUP UCAM Marks Notifier Bot](https://github.com/arnobiscoding/BUP-UCAM-Marks-Notifier-Bot)
+
+<div>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" />
+  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" />
+</div>
+
 **Get notified the instant marks are published!**
 
 Checks BUP UCAM portal for newly published marks and sends personalized Telegram notifications.
@@ -188,20 +251,36 @@ Checks BUP UCAM portal for newly published marks and sends personalized Telegram
 - Runs headlessly and can be scheduled
 - State tracking via `context.json`
 
-**Tech:** Python, Selenium, Telegram Bot API, BeautifulSoup
+<div align="center">
+  <a href="https://github.com/arnobiscoding/BUP-UCAM-Marks-Notifier-Bot">
+    <img src="https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</div>
+
+</td>
+<td width="50%">
+
+</td>
+</tr>
+
+</table>
 
 ---
 
 ## What I Do Best
 
-### **Building Payment Systems Without APIs**
+<table>
+<tr>
+<td width="50%">
+
+### Building Payment Systems Without APIs
 When official providers ghost you, build it yourself:
 - Custom payment collection and verification systems
 - Payment reconciliation and tracking
 - Secure payment handling without official API access
 - Proof that you don't need permission to solve problems
 
-### **Web Automation & Scraping**
+### Web Automation & Scraping
 Expert in Selenium WebDriver for complex automation tasks:
 - Handling ASP.NET UpdatePanels and AJAX requests
 - Batch processing with parallel tab opening
@@ -209,7 +288,10 @@ Expert in Selenium WebDriver for complex automation tasks:
 - Stale element prevention
 - Authentication flow automation
 
-### **Building Profitable SaaS**
+</td>
+<td width="50%">
+
+### Building Profitable SaaS
 From idea to revenue:
 - Market research (identifying real student pain points)
 - MVP development and rapid iteration
@@ -217,13 +299,13 @@ From idea to revenue:
 - Freemium to premium conversion strategies
 - User acquisition and retention
 
-### **Algorithm Implementation**
+### Algorithm Implementation
 - Constraint Satisfaction Problems (CSP)
 - Backtracking with pruning
 - Hard and soft constraint handling
 - Optimization algorithms
 
-### **Full-Stack Development**
+### Full-Stack Development
 - Modern React applications with Material-UI
 - Next.js for server-side rendered applications
 - RESTful API design and implementation
@@ -232,13 +314,23 @@ From idea to revenue:
 - Caching strategies for performance
 - Deployment on Vercel, Netlify, and Google Cloud
 
+</td>
+</tr>
+</table>
+
 ---
 
 ## Philosophy
 
+<div align="center">
+
+### My Guiding Principles
+
 > **"If I have to do something more than twice, I automate it."**
 
 > **"If they won't give you the API, build your own solution."**
+
+</div>
 
 I believe in:
 - Building tools that solve **real problems** for **real people**
@@ -249,49 +341,48 @@ I believe in:
 
 ---
 
-## Why These Projects Matter
-
-All my automation tools were born from personal need:
-- Tired of manually checking for results? - Built a notifier bot
-- Course evaluations taking forever? - Automated them
-- Hate creating conflict-free schedules? - Built CourseCraft
-- bKash won't respond to API requests? - **Built my own payment system**
-- Need bulk email data? - Scraped it efficiently
-- Can't parse messy exam routines? - Extracted them programmatically
-
-**Every tool I build solves a problem I actually have. That's why they work.**
-
-**Every obstacle I face becomes a new project. That's why I keep building.**
-
----
-
 ## Key Achievements
 
-- **Built a profitable SaaS** as a student (200+ users, 20+ paying subscribers)
-- **Created a payment system without official API** when the provider ghosted me
-- **Automated repetitive university tasks** saving hundreds of hours
-- **Implemented CSP algorithm** for real-world scheduling problem
-- **Generated real revenue** with self-built payment infrastructure
-- **Shipped production-grade applications** on cloud infrastructure
+<div align="center">
+
+| Achievement | Impact |
+|:---|:---|
+| **Built a profitable SaaS** | 200+ users, 20+ paying subscribers |
+| **Created payment system without official API** | Processing 20+ payments/trimester |
+| **Automated repetitive university tasks** | Saved hundreds of hours |
+| **Implemented CSP algorithm** | Real-world scheduling problem solved |
+| **Generated real revenue** | Self-built payment infrastructure |
+| **Shipped production-grade apps** | On cloud infrastructure |
+
+</div>
 
 ---
 
 ## GitHub Stats
 
+<div align="center">
+
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=arnobiscoding&layout=compact&theme=radical)
+
+</div>
 
 ---
 
 ## Let's Connect!
 
-- **Portfolio**: https://arnobiscoding.github.io/portfolio
-- **CourseCraft**: [coursecraft.xyz](https://coursecraft.xyz)
-- **Email**: sadmanbarnob@gmail.com
-- **GitHub**: [@arnobiscoding](https://github.com/arnobiscoding)
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-arnobiscoding.github.io-FF6B6B?style=for-the-badge&logo=google-chrome&logoColor=white)](https://arnobiscoding.github.io/portfolio)
+[![CourseCraft](https://img.shields.io/badge/CourseCraft-coursecraft.xyz-4ECDC4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://coursecraft.xyz)
+[![Email](https://img.shields.io/badge/Email-sadmanbarnob@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sadmanbarnob@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-@arnobiscoding-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arnobiscoding)
+
+</div>
 
 ---
 
-### Current Status
+## Current Status
+
 - Building more automation tools to make student life easier
 - Scaling CourseCraft for the next trimester
 - Exploring new SaaS opportunities in the education tech space
@@ -299,10 +390,14 @@ All my automation tools were born from personal need:
 
 ---
 
-*"I will build a better world - one automation at a time"* - Arnob
+<div align="center">
+
+### *"I will build a better world - one automation at a time"* - Arnob
 
 ---
 
 *P.S. If you're a fellow student drowning in repetitive tasks, check out my repos. Your future self will thank you!*
 
 *P.P.S. If a company won't give you API access, remember: you're an engineer. You can build it yourself.*
+
+</div>
