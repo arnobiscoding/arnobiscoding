@@ -83,8 +83,6 @@ I'm a developer who believes in working smarter, not harder. I build automation 
 - **Built a complete payment system from scratch when the official provider wouldn't respond**
 - Proof that you don't need permission or official APIs to build what you need
 
-[Repository](https://github.com/arnobiscoding/Class-Scheduler-App) (Private - for obvious reasons)
-
 ---
 
 ## The bKash Story - When APIs Don't Respond, Engineers Innovate
