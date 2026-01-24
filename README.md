@@ -226,7 +226,7 @@ All my automation tools were born from personal need:
 
 ## 🤝 Let's Connect!
 
-- 💼 **Portfolio**: Coming soon!
+- 💼 **Portfolio**: https://arnobiscoding.github.io/portfolio
 - 🌐 **CourseCraft**: [coursecraft.xyz](https://coursecraft.xyz)
 - 📧 **Email**: sadmanbarnob@gmail.com
 - 💻 **GitHub**: [@arnobiscoding](https://github.com/arnobiscoding)
