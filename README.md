@@ -10,12 +10,14 @@ I'm a developer who believes in working smarter, not harder. I build automation 
 - 🤖 Automation enthusiast - I've automated almost everything from course evaluations to result notifications
 - 💰 Built and run [CourseCraft.xyz](https://coursecraft.xyz) - a profitable SaaS with 200+ users and 20+ paid users per trimester
 - 🛠️ Python + Selenium wizard for web automation
+- 💳 **Built my own payment collection system when bKash ghosted me** (because that's what engineers do!)
 - 📫 Reach me at: **sadmanbarnob@gmail.com**
 
 ## 💻 Tech Stack
 
 ### Frontend Development
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Material--UI](https://img.shields.io/badge/Material--UI-0081CB?style=for-the-badge&logo=material-ui&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
@@ -34,6 +36,7 @@ I'm a developer who believes in working smarter, not harder. I build automation 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 
 ---
 
@@ -54,7 +57,13 @@ I'm a developer who believes in working smarter, not harder. I build automation 
 - **Hard & Soft Constraints**: Support for mandatory rules (no time conflicts) and preferences (early classes, specific faculty)
 - **Real-time Validation**: Client-side constraint checking for instant feedback
 - **Banana Economy**: Custom virtual currency system for freemium/premium tiers
-- **Custom Payment Integration**: Built my own bKash payment system when I couldn't get their official API
+- **💳 CUSTOM BKASH PAYMENT SYSTEM**: 
+  - 📞 Tried to reach bKash for official API → **Got ghosted**
+  - 🔧 Did what any engineer would do → **Built my own solution**
+  - 💪 Now accepting real payments from users **without their official API**
+  - 🎯 Fully functional payment collection, verification, and reconciliation system
+  - 🚀 Processing 20+ payments per trimester with zero API access
+  - **This is peak "if they won't help you, help yourself" engineering**
 - **Smart Caching**: IndexedDB-based versioned cache system for optimal performance
 - **Scalable Backend**: Python Flask on Google Cloud Run + Supabase PostgreSQL
 
@@ -64,15 +73,40 @@ I'm a developer who believes in working smarter, not harder. I build automation 
 - Database: Supabase (PostgreSQL)
 - Caching: IndexedDB via idb-keyval
 - Auth: Supabase Authentication
+- Payments: **Custom-built bKash integration (no official API needed!)**
 - Deployment: Vercel (Frontend) + Google Cloud (Backend)
 
 **💡 Why It's Special:**
 - Solves a real pain point for students during course registration
 - Generates schedules in seconds that would take hours to manually figure out
 - Freemium model with premium features (my first profitable side project!)
-- Built a complete payment system without official API access
+- **Built a complete payment system from scratch when the official provider wouldn't respond**
+- Proof that you don't need permission or official APIs to build what you need
 
 [🔗 Repository](https://github.com/arnobiscoding/Class-Scheduler-App) (Private - for obvious reasons 😉)
+
+---
+
+## 💳 The bKash Story - When APIs Don't Respond, Engineers Innovate
+
+**The Problem:**
+- Needed to accept payments for CourseCraft premium subscriptions
+- bKash is the dominant payment method in Bangladesh
+- Applied for their official API access
+- Sent emails, filled forms, waited...
+- **Got absolutely ZERO response from them**
+
+**The Solution:**
+- 🎯 **Built my own bKash payment collection system**
+- 💡 Reverse-engineered the payment flow without API access
+- 🔐 Created secure payment verification mechanism
+- 📊 Built payment tracking and reconciliation dashboard
+- ✅ Now processing 20+ payments per trimester successfully
+
+**The Lesson:**
+> **"Don't wait for permission. If you need something to work and they won't help you, build it yourself."**
+
+This is what separates engineers from everyone else. We don't wait for APIs to be handed to us. We solve problems.
 
 ---
 
@@ -162,6 +196,13 @@ Checks BUP UCAM portal for newly published marks and sends personalized Telegram
 
 ## 🎯 What I Do Best
 
+### 💳 **Building Payment Systems Without APIs**
+When official providers ghost you, build it yourself:
+- Custom payment collection and verification systems
+- Payment reconciliation and tracking
+- Secure payment handling without official API access
+- Proof that you don't need permission to solve problems
+
 ### 🤖 **Web Automation & Scraping**
 Expert in Selenium WebDriver for complex automation tasks:
 - Handling ASP.NET UpdatePanels and AJAX requests
@@ -186,10 +227,12 @@ From idea to revenue:
 
 ### 🎨 **Full-Stack Development**
 - Modern React applications with Material-UI
+- Next.js for server-side rendered applications
 - RESTful API design and implementation
 - Database schema design
 - Authentication and authorization
 - Caching strategies for performance
+- Deployment on Vercel, Netlify, and Google Cloud
 
 ---
 
@@ -197,11 +240,14 @@ From idea to revenue:
 
 > **"If I have to do something more than twice, I automate it."**
 
+> **"If they won't give you the API, build your own solution."**
+
 I believe in:
 - ✅ Building tools that solve **real problems** for **real people**
 - ✅ Writing code that **saves time** (mine and others')
 - ✅ Creating products that people **actually pay for**
 - ✅ Automation as a way of life, not just a programming technique
+- ✅ **Not waiting for permission** - if you need it, build it
 
 ---
 
@@ -211,10 +257,24 @@ All my automation tools were born from personal need:
 - 😫 Tired of manually checking for results? → Built a notifier bot
 - 😴 Course evaluations taking forever? → Automated them
 - 🤔 Hate creating conflict-free schedules? → Built CourseCraft
+- 💳 bKash won't respond to API requests? → **Built my own payment system**
 - 📧 Need bulk email data? → Scraped it efficiently
 - 📅 Can't parse messy exam routines? → Extracted them programmatically
 
 **Every tool I build solves a problem I actually have. That's why they work.**
+
+**Every obstacle I face becomes a new project. That's why I keep building.**
+
+---
+
+## 🔥 Key Achievements
+
+- 💰 **Built a profitable SaaS** as a student (200+ users, 20+ paying subscribers)
+- 💳 **Created a payment system without official API** when the provider ghosted me
+- 🤖 **Automated repetitive university tasks** saving hundreds of hours
+- 🧠 **Implemented CSP algorithm** for real-world scheduling problem
+- 📈 **Generated real revenue** with self-built payment infrastructure
+- 🚀 **Shipped production-grade applications** on cloud infrastructure
 
 ---
 
@@ -237,6 +297,7 @@ All my automation tools were born from personal need:
 - Building more automation tools to make student life easier
 - Scaling CourseCraft for the next trimester
 - Exploring new SaaS opportunities in the education tech space
+- Proving that you don't need official APIs to build real products
 
 ---
 
@@ -245,3 +306,5 @@ All my automation tools were born from personal need:
 ---
 
 *P.S. If you're a fellow student drowning in repetitive tasks, check out my repos. Your future self will thank you!*
+
+*P.P.S. If a company won't give you API access, remember: you're an engineer. You can build it yourself.* 💪
