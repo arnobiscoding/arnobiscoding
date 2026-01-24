@@ -117,7 +117,7 @@ I'm a developer who believes in working smarter, not harder. I build automation 
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### [UCAM Results Notifier Bot](https://github.com/arnobiscoding/UCAM-Results-Notifier)
 
@@ -146,7 +146,7 @@ Automated bot that monitors the UCAM portal and sends personalized Telegram noti
 </div>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### [UIU Course Evaluation Bot](https://github.com/arnobiscoding/UIU-Course-Evaluation-Automation-Bot)
 
@@ -178,7 +178,7 @@ Automatically fills out all UIU course evaluations in minutes instead of hours.
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### [UIU eLMS Email Scraper](https://github.com/arnobiscoding/UIU-eLMS-email-scraper)
 
@@ -207,7 +207,7 @@ Automatically fills out all UIU course evaluations in minutes instead of hours.
 </div>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### [Exam Routine Extractor](https://github.com/arnobiscoding/Exam-Routine-Extractor)
 
@@ -237,7 +237,7 @@ Extracts exam schedules for EEE, CSE, BBA/BSECO, and BA English from messy HTML 
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### [BUP UCAM Marks Notifier Bot](https://github.com/arnobiscoding/BUP-UCAM-Marks-Notifier-Bot)
 
