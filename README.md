@@ -299,7 +299,7 @@ All my automation tools were born from personal need:
 
 ---
 
-*"Working smarter, not harder - one automation at a time"* - Arnob
+*"I will build a better world - one automation at a time"* - Arnob
 
 ---
 
