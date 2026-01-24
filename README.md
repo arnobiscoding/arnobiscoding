@@ -50,7 +50,7 @@ I'm a developer who believes in working smarter, not harder. I build automation 
 - **200+ active users** each trimester
 - **20+ paid subscribers** generating real revenue
 - Running in production since June 2025
-- Students' go-to tool for course registration
+- Students' go-to tool for section selection at UIU
 
 **Technical Achievements:**
 - **CSP Solver**: Implemented Constraint Satisfaction Problem algorithm in JavaScript
