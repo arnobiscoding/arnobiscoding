@@ -18,6 +18,7 @@ I'm a developer who believes in working smarter, not harder. I build automation 
 ### Frontend Development
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Material--UI](https://img.shields.io/badge/Material--UI-0081CB?style=for-the-badge&logo=material-ui&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
@@ -89,7 +90,13 @@ I'm a developer who believes in working smarter, not harder. I build automation 
 - **Smart Caching**: IndexedDB-based versioned cache system
 - **Scalable Backend**: Python Flask on Google Cloud Run + Supabase PostgreSQL
 
-#### Tech Stack:Frontend: React 19 • Material-UI • Vite Backend: SupabaseRPC Database: Supabase (PostgreSQL) Auth: Supabase Authentication Payments: Custom bKash Integration Deploy: Netlify
+#### Tech Stack:
+![React](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Material-UI](https://img.shields.io/badge/Material--UI-0081CB?style=flat-square&logo=material-ui&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
 
 #### Why It's Special:
 > Solves a real pain point for students during course registration. Generates schedules in seconds that would take hours to manually figure out. **Built a complete payment system from scratch when the official provider wouldn't respond.** Proof that you don't need permission or official APIs to build what you need.
@@ -258,8 +265,6 @@ Checks BUP UCAM portal for newly published marks and sends personalized Telegram
 </div>
 
 </td>
-<td width="50%">
-
 </td>
 </tr>
 
@@ -271,7 +276,7 @@ Checks BUP UCAM portal for newly published marks and sends personalized Telegram
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### Building Payment Systems Without APIs
 When official providers ghost you, build it yourself:
@@ -289,7 +294,7 @@ Expert in Selenium WebDriver for complex automation tasks:
 - Authentication flow automation
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### Building Profitable SaaS
 From idea to revenue:
@@ -358,9 +363,11 @@ I believe in:
 
 ---
 
-## GitHub Stats
+## Quick Stats
 
 <div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=arnobiscoding&show_icons=true&theme=radical&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=arnobiscoding&layout=compact&theme=radical)
 
@@ -373,8 +380,11 @@ I believe in:
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-arnobiscoding.github.io-FF6B6B?style=for-the-badge&logo=google-chrome&logoColor=white)](https://arnobiscoding.github.io/portfolio)
+
 [![CourseCraft](https://img.shields.io/badge/CourseCraft-coursecraft.xyz-4ECDC4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://coursecraft.xyz)
+
 [![Email](https://img.shields.io/badge/Email-sadmanbarnob@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sadmanbarnob@gmail.com)
+
 [![GitHub](https://img.shields.io/badge/GitHub-@arnobiscoding-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arnobiscoding)
 
 </div>
