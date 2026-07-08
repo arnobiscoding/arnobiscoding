@@ -8,7 +8,7 @@ I'm a developer who believes in working smarter, not harder. I build automation 
 
 - Student at United International University (UIU)
 - Automation enthusiast - I've automated almost everything from course evaluations to result notifications
-- Built and run [CourseCraft.xyz](https://coursecraft.xyz) - a profitable SaaS with 200+ users and 20+ paid users per trimester
+- Built and run [CourseCraft.space](https://coursecraft.space) - a profitable SaaS with 200+ users and 20+ paid users per trimester
 - Python + Selenium wizard for web automation
 - **Built my own payment collection system when bKash ghosted me** (because that's what engineers do!)
 - Reach me at: **sadmanbarnob@gmail.com**
@@ -47,8 +47,8 @@ I'm a developer who believes in working smarter, not harder. I build automation 
 
 ### Flagship Product
 
-<a href="https://coursecraft.xyz" target="_blank">
-  <img src="https://img.shields.io/badge/Live_at-coursecraft.xyz-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logoColor=white" />
+<a href="https://coursecraft.space" target="_blank">
+  <img src="https://img.shields.io/badge/Live_at-coursecraft.space-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logoColor=white" />
 </a>
 
 </div>
@@ -57,7 +57,7 @@ I'm a developer who believes in working smarter, not harder. I build automation 
 <tr>
 <td width="100%">
 
-### [CourseCraft](https://coursecraft.xyz) - *My Inverted Spear of Heaven*
+### [CourseCraft](https://coursecraft.space) - *My Inverted Spear of Heaven*
 
 <div>
   <img src="https://img.shields.io/badge/Users-200+-success?style=flat-square&logo=users" />
@@ -102,8 +102,8 @@ I'm a developer who believes in working smarter, not harder. I build automation 
 > Solves a real pain point for students during course registration. Generates schedules in seconds that would take hours to manually figure out. **Built a complete payment system from scratch when the official provider wouldn't respond.** Proof that you don't need permission or official APIs to build what you need.
 
 <div align="center">
-  <a href="https://coursecraft.xyz" target="_blank">
-    <img src="https://img.shields.io/badge/Try_it_Now-coursecraft.xyz-FF6B6B?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  <a href="https://coursecraft.space" target="_blank">
+    <img src="https://img.shields.io/badge/Try_it_Now-coursecraft.space-FF6B6B?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
 </div>
 
@@ -381,7 +381,7 @@ I believe in:
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-arnobiscoding.github.io-FF6B6B?style=for-the-badge&logo=google-chrome&logoColor=white)](https://arnobiscoding.github.io/portfolio)
 
-[![CourseCraft](https://img.shields.io/badge/CourseCraft-coursecraft.xyz-4ECDC4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://coursecraft.xyz)
+[![CourseCraft](https://img.shields.io/badge/CourseCraft-coursecraft.space-4ECDC4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://coursecraft.space)
 
 [![Email](https://img.shields.io/badge/Email-sadmanbarnob@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sadmanbarnob@gmail.com)
 
