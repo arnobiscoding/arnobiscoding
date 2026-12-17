@@ -8,7 +8,7 @@ I'm a developer who believes in working smarter, not harder. I build automation 
 
 - Student at United International University (UIU)
 - Automation enthusiast - I've automated almost everything from course evaluations to result notifications
-- Built and run [CourseCraft.space](https://coursecraft.space) - a profitable SaaS with 200+ users and 20+ paid users per trimester
+- Built and run [CourseCraft.space](https://coursecraft.space) - a profitable SaaS with 1000+ users and 20+ paid users per trimester
 - Python + Selenium wizard for web automation
 - **Built my own payment collection system when bKash ghosted me** (because that's what engineers do!)
 - Reach me at: **sadmanbarnob@gmail.com**
